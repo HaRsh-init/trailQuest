@@ -1,0 +1,110 @@
+[
+  {
+    "id": "nag-tibba-trek",
+    "name": "Nag Tibba Trek",
+    "region": "uttarakhand",
+    "difficulty": "easy",
+    "duration_days": 2,
+    "altitude_m": 3022,
+    "description": "A beginner-friendly Himalayan trek with forest trails and panoramic mountain views."
+  },
+  {
+    "id": "kheerganga-trek",
+    "name": "Kheerganga Trek",
+    "region": "himachal_pradesh",
+    "difficulty": "easy",
+    "duration_days": 2,
+    "altitude_m": 2960,
+    "description": "Popular trek through forests and waterfalls ending at natural hot springs."
+  },
+  {
+    "id": "sandakphu-trek",
+    "name": "Sandakphu Trek",
+    "region": "west_bengal",
+    "difficulty": "moderate",
+    "duration_days": 6,
+    "altitude_m": 3636,
+    "description": "Famous for views of Everest, Kanchenjunga, Lhotse, and Makalu."
+  },
+  {
+    "id": "valley-of-flowers",
+    "name": "Valley of Flowers Trek",
+    "region": "uttarakhand",
+    "difficulty": "moderate",
+    "duration_days": 6,
+    "altitude_m": 3658,
+    "description": "UNESCO World Heritage trek known for vibrant alpine flowers and scenic valleys."
+  },
+  {
+    "id": "hampta-pass-trek",
+    "name": "Hampta Pass Trek",
+    "region": "himachal_pradesh",
+    "difficulty": "moderate",
+    "duration_days": 5,
+    "altitude_m": 4270,
+    "description": "A dramatic crossover trek from lush green valleys to barren Spiti landscapes."
+  },
+  {
+    "id": "kedarkantha-trek",
+    "name": "Kedarkantha Trek",
+    "region": "uttarakhand",
+    "difficulty": "easy",
+    "duration_days": 5,
+    "altitude_m": 3810,
+    "description": "One of India’s most popular winter treks with snowy trails and summit views."
+  },
+  {
+    "id": "beas-kund-trek",
+    "name": "Beas Kund Trek",
+    "region": "himachal_pradesh",
+    "difficulty": "easy",
+    "duration_days": 3,
+    "altitude_m": 3700,
+    "description": "Short alpine trek leading to the origin point of the Beas River."
+  },
+  {
+    "id": "rajmachi-fort-trek",
+    "name": "Rajmachi Fort Trek",
+    "region": "maharashtra",
+    "difficulty": "easy",
+    "duration_days": 1,
+    "altitude_m": 820,
+    "description": "Monsoon-favorite trek with lush greenery, waterfalls, and historic forts."
+  },
+  {
+    "id": "dzukou-valley-trek",
+    "name": "Dzukou Valley Trek",
+    "region": "nagaland",
+    "difficulty": "moderate",
+    "duration_days": 2,
+    "altitude_m": 2452,
+    "description": "Beautiful valley trek famous for seasonal flowers and rolling green landscapes."
+  },
+  {
+    "id": "chembra-peak-trek",
+    "name": "Chembra Peak Trek",
+    "region": "kerala",
+    "difficulty": "easy",
+    "duration_days": 1,
+    "altitude_m": 2100,
+    "description": "Scenic Wayanad trek known for its heart-shaped lake and tea plantations."
+  },
+  {
+    "id": "tadiandamol-trek",
+    "name": "Tadiandamol Trek",
+    "region": "karnataka",
+    "difficulty": "easy",
+    "duration_days": 2,
+    "altitude_m": 1748,
+    "description": "Highest peak in Coorg with grassy slopes and shola forest trails."
+  },
+  {
+    "id": "kashmir-great-lakes",
+    "name": "Kashmir Great Lakes Trek",
+    "region": "jammu_and_kashmir",
+    "difficulty": "difficult",
+    "duration_days": 7,
+    "altitude_m": 4200,
+    "description": "Iconic multi-lake Himalayan trek with alpine meadows and breathtaking scenery."
+  }
+]

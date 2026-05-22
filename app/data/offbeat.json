@@ -1,0 +1,13 @@
+[
+  {
+    "id": "kutla-meadows",
+    "name": "Kutla Meadows",
+    "region": "himachal_pradesh",
+    "near_trail": "triund-trek",
+    "type": "meadow",
+    "vibe": "silent and remote",
+    "description": "Your description here",
+    "how_to_reach": "How to get there",
+    "crowd_level": "very low"
+  }
+]
